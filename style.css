@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient( 135deg, #fce4ec 0%, #f8bbd0 100%);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* for sefari support */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    width: 85%;
+    max-width: 400px;
+    background-image: url(my\ bby\ mono.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: #880e4f;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+#reason-text {
+    font-family: 'Dancing script', cursive;
+    font-size: 1.8rem;
+    color: #ad1457;
+    min-height: 100px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button {
+    background: #ad1457;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(173, 20, 87, 0.3);
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #880e4f;
+    box-shadow: 0 6px 20px rgba(173, 20, 87, 0.4);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) ;
+    }
+}
